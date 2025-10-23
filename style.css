@@ -1,0 +1,35 @@
+body {
+    background: rgb(240, 197, 248);
+    color: rgb(168, 16, 182);
+    font-family: "Dancing Script", cursive;
+    font-size: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 650px;
+    padding: 20px;
+}
+
+button {
+    background: rgb(228, 9, 180);
+    color: white;
+    font-family: "Dancing Script", cursive;
+    font-size: 30px;
+}
+
+.passo {
+    display: none;
+}
+
+.passo.ativo {
+    display: block;
+}
+
+main {
+    max-width: 95%;
+    text-align: center;
+}
+
+img {
+    max-width: 40%;
+}

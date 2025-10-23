@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Jornada do Pássaro Azul</title>
+</head>
+
+<body>
+    <main>
+        <div class="passo ativo" id="passo-0">
+            <img src="img/cenario-inicial.jpg" alt="">
+            <p>Um pequeno pássaro se perdeu do seu ninho e precisa da sua ajuda para voltar pra casa.</p>
+            <button class="btn-proximo" data-proximo="1">Vamos ajudá-lo</button>
+        </div>
+
+        <div class="passo" id="passo-1">
+            <p>O dia amanhece e o pequeno pássaro acorda em uma floresta que não reconhece. O vento sopra suave entre as
+                árvores.</p>
+            <p>Por onde ele deve começar sua jornada?</p>
+            <button class="btn-proximo" data-proximo="2">Seguir pela trilha iluminada</button>
+            <button class="btn-proximo" data-proximo="8">Voar até o rio próximo</button>
+        </div>
+
+        <div class="passo" id="passo-2">
+            <p>O pássaro segue pela trilha e encontra uma tartaruga sábia, que diz:</p>
+            <p>“Seu ninho está além da colina, mas o caminho é cheio de escolhas.”</p>
+            <button class="btn-proximo" data-proximo="3">Perguntar mais sobre o caminho</button>
+            <button class="btn-proximo" data-proximo="5">Agradecer e continuar sozinho</button>
+        </div>
+
+        <div class="passo" id="passo-3">
+            <p>A tartaruga explica que existem dois caminhos: um curto, mas cheio de espinhos, e outro longo, porém
+                tranquilo.</p>
+            <p>O que o pássaro decide fazer?</p>
+            <button class="btn-proximo" data-proximo="4">Escolher o caminho curto</button>
+            <button class="btn-proximo" data-proximo="5">Escolher o caminho longo</button>
+        </div>
+
+        <div class="passo" id="passo-4">
+            <p>O pássaro enfrenta os espinhos, se esforça e finalmente chega ao topo da colina. Lá do alto, avista o seu
+                ninho ao longe!</p>
+            <p>Mas há uma tempestade se aproximando...</p>
+            <button class="btn-proximo" data-proximo="5">Apressar o voo até o ninho</button>
+        </div>
+
+        <div class="passo" id="passo-5">
+            <p>O pássaro voa com força, enfrentando o vento e a chuva. No meio do caminho, uma borboleta aparece e
+                oferece ajuda para guiá-lo.</p>
+            <p>O que ele faz?</p>
+            <button class="btn-proximo" data-proximo="6">Aceitar a ajuda da borboleta</button>
+            <button class="btn-proximo" data-proximo="7">Recusar e continuar sozinho</button>
+        </div>
+
+        <div class="passo" id="passo-6">
+            <p>Com a ajuda da borboleta, o pássaro encontra um abrigo seguro e espera a tempestade passar. Quando o sol
+                volta, ele vê o caminho para casa.</p>
+            <button class="btn-proximo" data-proximo="7">Seguir para o ninho</button>
+        </div>
+
+        <div class="passo" id="passo-7">
+            <p>Depois de uma longa jornada, o pequeno pássaro finalmente chega ao seu ninho. Sua família o recebe com
+                alegria!</p>
+            <button class="btn-proximo" data-proximo="9">Fim</button>
+        </div>
+
+        <div class="passo" id="passo-8">
+            <p>O pássaro voa até o rio e vê seu reflexo na água. Lá, ele se lembra da voz da mãe dizendo: “Quando
+                estiver perdido, siga o brilho do sol.”</p>
+            <button class="btn-proximo" data-proximo="2">Seguir o brilho do sol</button>
+        </div>
+
+        <div class="passo" id="passo-9">
+            <img src="img/cenario-final.jpg" alt="">
+            <p>O pássaro aprendeu que coragem e paciência sempre o levarão de volta para casa.</p>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
